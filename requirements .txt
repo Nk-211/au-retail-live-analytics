@@ -1,0 +1,9 @@
+pandas>=2.1
+numpy>=1.26
+openpyxl>=3.1
+xlsxwriter>=3.1
+sqlalchemy>=2.0
+tzdata            # needed on Windows for time zones
+# Pick ONE driver for your database (SQLite needs none):
+# pyodbc>=5.0            # SQL Server  (also install "ODBC Driver 18 for SQL Server")
+# psycopg2-binary>=2.9   # PostgreSQL
