@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+.env
+venv/
+.venv/
+reports/Daily_Trading_Report_*.xlsx
+*.pbix
